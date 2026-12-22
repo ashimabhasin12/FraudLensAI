@@ -1,0 +1,90 @@
+﻿[
+    {
+        "id": "K01",
+        "category": "Upfront payment",
+        "patterns": [
+            "\\b(?:pay|submit|provide|deposit)\\b.{0,45}\\b(?:fee|fees|deposit|payment)\\b",
+            "\\b(?:registration|processing|application|training|equipment|administrative)[ -]+fees?\\b",
+            "\\b(?:payment|fee)\\b.{0,40}\\b(?:required|before joining|in advance)\\b"
+        ]
+    },
+    {
+        "id": "K02",
+        "category": "Suspicious financial activity",
+        "patterns": [
+            "\\b(?:your|personal)\\s+bank account\\b.{0,80}\\b(?:receive|transfer|process|deposit|payments?)\\b",
+            "\\b(?:receive|transfer|forward|send)\\b.{0,40}\\b(?:money|funds)\\b.{0,50}\\b(?:commission|personal account|on behalf)\\b",
+            "\\b(?:deposit|cash)\\s+(?:a|the|your)\\s+(?:check|cheque)\\b"
+        ]
+    },
+    {
+        "id": "K03",
+        "category": "Unrealistic compensation",
+        "patterns": [
+            "\\b(?:guaranteed|unlimited|instant)\\s+(?:income|earnings|profits?)\\b",
+            "\\b(?:easy|quick|fast)\\s+(?:cash|money|income)\\b",
+            "\\bearn\\b.{0,30}\\b(?:daily|weekly|per day)\\b.{0,40}\\b(?:no experience|little effort)\\b",
+            "\\b(?:get rich|financial freedom|make money fast)\\b"
+        ]
+    },
+    {
+        "id": "K04",
+        "category": "Recruitment irregularities",
+        "patterns": [
+            "\\bno\\s+(?:formal\\s+)?interviews?\\b",
+            "\\b(?:guaranteed|automatic|instant)\\s+(?:job|employment|approval|hiring)\\b",
+            "\\b(?:hired|selected|accepted)\\b.{0,30}\\bwithout\\b.{0,25}\\binterview\\b"
+        ]
+    },
+    {
+        "id": "K05",
+        "category": "Pressure tactics",
+        "patterns": [
+            "\\b(?:act|respond|apply|reply)\\s+(?:now|immediately|today)\\b",
+            "\\b(?:limited time|limited slots|limited positions)\\b",
+            "\\b(?:urgent|immediate)\\s+(?:hiring|recruitment|employment)\\b"
+        ]
+    },
+    {
+        "id": "K06",
+        "category": "Sensitive information request",
+        "patterns": [
+            "\\b(?:send|provide|submit|share)\\b.{0,60}\\b(?:passport|social security number|social insurance number|bank details|credit card)\\b",
+            "\\b(?:bank|account)\\s+(?:password|login credentials|pin)\\b"
+        ]
+    },
+    {
+        "id": "K07",
+        "category": "Unofficial communication",
+        "patterns": [
+            "\\b(?:contact|message|interview|chat|reach)\\b.{0,35}\\b(?:telegram|whatsapp|signal|skype|hangouts)\\b",
+            "\\b(?:telegram|whatsapp|skype)\\s+(?:interview|recruitment)\\b"
+        ]
+    },
+    {
+        "id": "K08",
+        "category": "Reshipping activity",
+        "patterns": [
+            "\\b(?:reship|re-ship|forward|repackage)\\b.{0,30}\\b(?:packages|parcels|goods)\\b",
+            "\\breceive\\b.{0,30}\\bpackages\\b.{0,50}\\b(?:forward|reship|repackage)\\b"
+        ]
+    },
+    {
+        "id": "K09",
+        "category": "Low-barrier recruitment",
+        "patterns": [
+            "\\bno\\s+(?:prior\\s+|previous\\s+)?experience\\s+(?:needed|required|necessary)\\b",
+            "\\b(?:anyone|everybody|everyone)\\s+can\\s+apply\\b",
+            "\\bno\\s+(?:qualifications|skills)\\s+(?:required|needed)\\b"
+        ]
+    },
+    {
+        "id": "K10",
+        "category": "Remote earning promotion",
+        "patterns": [
+            "\\b(?:work|working|earn)\\s+from\\s+home\\b",
+            "\\b(?:part time|part-time)\\b.{0,50}\\b(?:extra income|extra cash)\\b",
+            "\\b(?:home based|home-based)\\s+(?:business|opportunity|income)\\b"
+        ]
+    }
+]

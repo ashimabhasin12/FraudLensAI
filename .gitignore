@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+*.pkl
+*.joblib
+*.pt
+*.safetensors
+.ipynb_checkpoints/
+.pytest_cache/
+
+*.db
+*.db-wal
+*.db-shm
+
+# Backend runtime artifacts
+*.bak
+.coverage
+htmlcov/
+results/backend/coverage/
+*.db
+*.db-wal
+*.db-shm

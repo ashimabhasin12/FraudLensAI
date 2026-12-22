@@ -1,0 +1,11 @@
+﻿rule_ids,indicator,source_ids,evidence_status,interpretation,false_positive_conditions
+R01;K01,Upfront payment,S01;S02;S06,Supported,Required payment to obtain employment,Legitimate professional licensing or independent training
+R02;K02,Suspicious financial activity,S01;S02,Supported,Personal account used to receive or forward employer funds,Ordinary authorized financial duties
+R03;K03,Unrealistic compensation,S01;S02;S06,Contextual,Disproportionate earnings relative to effort,Legitimate commission or performance incentives
+R04;K04,Recruitment irregularities,S03;S04;S08,Contextual,Unverified rapid hiring or skipped screening,Seasonal recruitment or internal hiring
+R05;K05,Pressure tactics,S06;S07,Contextual,Coercive pressure to accept or pay immediately,Ordinary application deadlines
+R06;K06,Sensitive information requests,S01;S03;S07;S08,Supported,Premature or inappropriate collection of sensitive information,Verified post-hire payroll documentation
+R07;K07,Unofficial communication,S01;S03;S04,Contextual,Unverified recruitment through messaging applications,Legitimate recruiter communication
+R08;K08,Reshipping activity,S02;S05,Supported,Suspicious personal receipt and forwarding of goods,Legitimate logistics and warehouse employment
+K09,Low-barrier recruitment,S01;S06,Indirect,Minimal effort combined with disproportionate compensation,Legitimate entry-level employment
+K10,Remote earning promotion,S01;S02;S03,Indirect,Remote work combined with deceptive financial requests,Legitimate remote employment

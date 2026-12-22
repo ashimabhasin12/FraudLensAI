@@ -1,0 +1,106 @@
+﻿[
+    {
+        "id": "R01",
+        "category": "Financial exploitation",
+        "indicator": "Upfront payment",
+        "patterns": [
+            "registration fee",
+            "processing fee",
+            "upfront payment",
+            "application fee",
+            "training fee",
+            "security deposit"
+        ],
+        "weight": 4
+    },
+    {
+        "id": "R02",
+        "category": "Financial exploitation",
+        "indicator": "Suspicious money transfer",
+        "patterns": [
+            "wire transfer",
+            "western union",
+            "money transfer",
+            "cash a check",
+            "deposit a check",
+            "send money"
+        ],
+        "weight": 4
+    },
+    {
+        "id": "R03",
+        "category": "Misleading compensation",
+        "indicator": "Unrealistic income promises",
+        "patterns": [
+            "guaranteed income",
+            "easy money",
+            "unlimited earnings",
+            "get rich",
+            "earn money fast"
+        ],
+        "weight": 3
+    },
+    {
+        "id": "R04",
+        "category": "Recruitment irregularities",
+        "indicator": "No formal recruitment process",
+        "patterns": [
+            "no interview",
+            "immediate hiring",
+            "guaranteed employment",
+            "instant approval"
+        ],
+        "weight": 2
+    },
+    {
+        "id": "R05",
+        "category": "Social engineering",
+        "indicator": "Urgency and pressure",
+        "patterns": [
+            "act now",
+            "limited positions",
+            "urgent hiring",
+            "apply immediately",
+            "limited time offer"
+        ],
+        "weight": 1
+    },
+    {
+        "id": "R06",
+        "category": "Identity theft",
+        "indicator": "Sensitive information request",
+        "patterns": [
+            "bank account details",
+            "credit card number",
+            "bank login",
+            "social insurance number",
+            "social security number"
+        ],
+        "weight": 3
+    },
+    {
+        "id": "R07",
+        "category": "Communication irregularities",
+        "indicator": "Informal recruitment channel",
+        "patterns": [
+            "contact via telegram",
+            "message on whatsapp",
+            "telegram interview",
+            "whatsapp interview"
+        ],
+        "weight": 2
+    },
+    {
+        "id": "R08",
+        "category": "Suspicious employment activity",
+        "indicator": "Reshipping or payment handling",
+        "patterns": [
+            "reship packages",
+            "receive packages",
+            "forward packages",
+            "receive payments",
+            "process payments from home"
+        ],
+        "weight": 3
+    }
+]
