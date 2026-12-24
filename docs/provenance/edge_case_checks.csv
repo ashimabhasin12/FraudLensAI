@@ -1,0 +1,17 @@
+case,synthetic_text,feature,expected_current_behavior,observed,matches_expectation,interpretation
+Clean control,A professional engineering position at a verified employer.,K01,0,0,True,No payment language
+Negation suppression,Never pay a registration fee.,K01,0,0,True,Preceding never; local negation rule
+Negation limitation,No registration fee is required.,K01,1,1,True,No is not covered by the prefix rule
+Benign urgency,Apply today to our graduate internship.,K05,1,1,True,Ordinary deadline is not fraud
+Benign remote,Work from home for our established software company.,K10,1,1,True,Remote status alone is not fraud
+Benign entry-level,No experience required.,K09,1,1,True,Entry-level eligibility alone is not fraud
+Benign logistics,Reship the packages as part of our warehouse duties.,K08,1,1,True,Logistics context can be legitimate
+Benign authorized financial duty,Deposit a check at the company bank.,K02,1,1,True,Cheque handling may be legitimate
+Benign interview channel,Contact us on WhatsApp for an interview.,K07,1,1,True,Messaging application alone is not fraud
+Benign compensation,Unlimited earnings with commission.,K03,1,1,True,Legitimate commission jobs may use earnings claims
+Benign post-hire identity,Send your passport after verified onboarding.,K06,1,1,True,The pattern does not check hiring stage
+Benign rapid decision,Guaranteed employment in an internal program.,K04,1,1,True,Pattern does not verify context
+Interaction remote/low barrier,Work from home. No experience required.,I01_remote_low_barrier,1,1,True,Conjunction of K09 and K10
+Interaction payment/pressure,Pay a fee. Apply today.,I02_payment_pressure,1,1,True,Conjunction of K01 and K05
+Interaction unofficial/sensitive,Contact us on Telegram. Send your passport.,I03_unofficial_sensitive,1,1,True,Conjunction of K07 and K06
+Interaction compensation/low barrier,Guaranteed income. No experience required.,I04_income_low_barrier,1,1,True,Conjunction of K03 and K09

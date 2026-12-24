@@ -1,40 +1,22 @@
-﻿# Dataset Card
+# Dataset card
 
-## Primary Dataset: EMSCAD
+## Primary corpus: EMSCAD
 
-Source:
-https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction
+Dataset publication: Vidros et al. (2017), https://doi.org/10.3390/fi9010006. The project used the Kaggle-hosted fake job postings release: https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction.
 
-Original records: 17,880
-Legitimate records: 17,014
-Fraudulent records: 866
+| Stage | Records | Fraud-labelled |
+|---|---:|---:|
+| Original | 17,880 | 866 |
+| Preprocessed | 17,535 | 855 |
 
-## Preprocessed Dataset
+The preprocessed corpus has 4,685 template groups. Five group-disjoint test partitions each contain 2,505 advertisements including 122 fraud-labelled records. The same corpus is reused across repetitions, so test appearances are not independent unique samples.
 
-Cleaned records: 17,535
-Legitimate records: 16,680
-Fraudulent records: 855
-Template groups: 4,685
+Historical labels are inherited from the original source; no independent reannotation is claimed. The positive minority count agrees with the original publication, but row-level release/label integrity has not been independently confirmed. Boumber et al. (2024), https://aclanthology.org/2024.lrec-main.468/, report correcting flipped job-scam labels in an EMSCAD-derived corpus. Before new experiments, record the original file hash and verify label semantics and version. Their derived Job Scams subset is not independent from EMSCAD. Grouping using repeated profile and description fields may miss paraphrased templates.
 
-## Leakage-Controlled Evaluation
+## Exploratory recent external candidates
 
-Five grouped repetitions using seeds:
-42, 123, 2027, 3407, 5678.
+207 candidates: 195 employer career-portal postings, 12 consumer-reported suspected scam communications. There are 110 template groups; eight are suspected-scam groups. Automated retrieval found 199 accessible pages but only 18 exact input-text matches. Eight employer sources were inaccessible. All 207 decisions remain pending independent review; positive labels are allegations and the negative class originates from different sources. Do not treat this set as a validated benchmark.
 
-Each test partition contains 2,505 advertisements,
-including 122 fraudulent advertisements.
+## Availability
 
-All five repetitions have zero template-group overlap
-between training, validation and test partitions.
-
-## Limitations
-
-- Historical employment advertisements.
-- Substantial class imbalance.
-- Original labels are not independently revalidated.
-- Grouping may not capture every near-duplicate template.
-- Repeated partitions reuse the same underlying dataset.
-- Recent independent validation remains pending.
-
-Raw and processed datasets are excluded from this repository.
-Users must obtain the data under applicable usage terms.
+Raw and processed datasets, individual predictions, complaint texts, personal identifiers and review files are excluded from the public repository. Users must obtain authorized datasets and review applicable usage terms. Do not publish external source records without appropriate permissions.

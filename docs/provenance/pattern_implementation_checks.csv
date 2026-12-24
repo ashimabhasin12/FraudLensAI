@@ -1,0 +1,69 @@
+rule_id,pattern_index,pattern,synthetic_positive_probe,check,passed
+R01,1,registration fee,registration fee,literal phrase and category output,True
+R01,2,processing fee,processing fee,literal phrase and category output,True
+R01,3,upfront payment,upfront payment,literal phrase and category output,True
+R01,4,application fee,application fee,literal phrase and category output,True
+R01,5,training fee,training fee,literal phrase and category output,True
+R01,6,security deposit,security deposit,literal phrase and category output,True
+R02,1,wire transfer,wire transfer,literal phrase and category output,True
+R02,2,western union,western union,literal phrase and category output,True
+R02,3,money transfer,money transfer,literal phrase and category output,True
+R02,4,cash a check,cash a check,literal phrase and category output,True
+R02,5,deposit a check,deposit a check,literal phrase and category output,True
+R02,6,send money,send money,literal phrase and category output,True
+R03,1,guaranteed income,guaranteed income,literal phrase and category output,True
+R03,2,easy money,easy money,literal phrase and category output,True
+R03,3,unlimited earnings,unlimited earnings,literal phrase and category output,True
+R03,4,get rich,get rich,literal phrase and category output,True
+R03,5,earn money fast,earn money fast,literal phrase and category output,True
+R04,1,no interview,no interview,literal phrase and category output,True
+R04,2,immediate hiring,immediate hiring,literal phrase and category output,True
+R04,3,guaranteed employment,guaranteed employment,literal phrase and category output,True
+R04,4,instant approval,instant approval,literal phrase and category output,True
+R05,1,act now,act now,literal phrase and category output,True
+R05,2,limited positions,limited positions,literal phrase and category output,True
+R05,3,urgent hiring,urgent hiring,literal phrase and category output,True
+R05,4,apply immediately,apply immediately,literal phrase and category output,True
+R05,5,limited time offer,limited time offer,literal phrase and category output,True
+R06,1,bank account details,bank account details,literal phrase and category output,True
+R06,2,credit card number,credit card number,literal phrase and category output,True
+R06,3,bank login,bank login,literal phrase and category output,True
+R06,4,social insurance number,social insurance number,literal phrase and category output,True
+R06,5,social security number,social security number,literal phrase and category output,True
+R07,1,contact via telegram,contact via telegram,literal phrase and category output,True
+R07,2,message on whatsapp,message on whatsapp,literal phrase and category output,True
+R07,3,telegram interview,telegram interview,literal phrase and category output,True
+R07,4,whatsapp interview,whatsapp interview,literal phrase and category output,True
+R08,1,reship packages,reship packages,literal phrase and category output,True
+R08,2,receive packages,receive packages,literal phrase and category output,True
+R08,3,forward packages,forward packages,literal phrase and category output,True
+R08,4,receive payments,receive payments,literal phrase and category output,True
+R08,5,process payments from home,process payments from home,literal phrase and category output,True
+K01,1,"\b(?:pay|submit|provide|deposit)\b.{0,45}\b(?:fee|fees|deposit|payment)\b",Pay a fee.,regex and category output,True
+K01,2,\b(?:registration|processing|application|training|equipment|administrative)[ -]+fees?\b,Registration fee.,regex and category output,True
+K01,3,"\b(?:payment|fee)\b.{0,40}\b(?:required|before joining|in advance)\b",Payment required.,regex and category output,True
+K02,1,"\b(?:your|personal)\s+bank account\b.{0,80}\b(?:receive|transfer|process|deposit|payments?)\b",Your personal bank account will receive payments.,regex and category output,True
+K02,2,"\b(?:receive|transfer|forward|send)\b.{0,40}\b(?:money|funds)\b.{0,50}\b(?:commission|personal account|on behalf)\b",Receive money for commission.,regex and category output,True
+K02,3,\b(?:deposit|cash)\s+(?:a|the|your)\s+(?:check|cheque)\b,Deposit a check.,regex and category output,True
+K03,1,\b(?:guaranteed|unlimited|instant)\s+(?:income|earnings|profits?)\b,Guaranteed income.,regex and category output,True
+K03,2,\b(?:easy|quick|fast)\s+(?:cash|money|income)\b,Easy money.,regex and category output,True
+K03,3,"\bearn\b.{0,30}\b(?:daily|weekly|per day)\b.{0,40}\b(?:no experience|little effort)\b",Earn daily with no experience.,regex and category output,True
+K03,4,\b(?:get rich|financial freedom|make money fast)\b,Get rich.,regex and category output,True
+K04,1,\bno\s+(?:formal\s+)?interviews?\b,No interview.,regex and category output,True
+K04,2,\b(?:guaranteed|automatic|instant)\s+(?:job|employment|approval|hiring)\b,Guaranteed employment.,regex and category output,True
+K04,3,"\b(?:hired|selected|accepted)\b.{0,30}\bwithout\b.{0,25}\binterview\b",Hired without an interview.,regex and category output,True
+K05,1,\b(?:act|respond|apply|reply)\s+(?:now|immediately|today)\b,Apply today.,regex and category output,True
+K05,2,\b(?:limited time|limited slots|limited positions)\b,Limited positions.,regex and category output,True
+K05,3,\b(?:urgent|immediate)\s+(?:hiring|recruitment|employment)\b,Urgent hiring.,regex and category output,True
+K06,1,"\b(?:send|provide|submit|share)\b.{0,60}\b(?:passport|social security number|social insurance number|bank details|credit card)\b",Send your passport.,regex and category output,True
+K06,2,\b(?:bank|account)\s+(?:password|login credentials|pin)\b,Bank password.,regex and category output,True
+K07,1,"\b(?:contact|message|interview|chat|reach)\b.{0,35}\b(?:telegram|whatsapp|signal|skype|hangouts)\b",Contact us on Telegram.,regex and category output,True
+K07,2,\b(?:telegram|whatsapp|skype)\s+(?:interview|recruitment)\b,WhatsApp interview.,regex and category output,True
+K08,1,"\b(?:reship|re-ship|forward|repackage)\b.{0,30}\b(?:packages|parcels|goods)\b",Reship the packages.,regex and category output,True
+K08,2,"\breceive\b.{0,30}\bpackages\b.{0,50}\b(?:forward|reship|repackage)\b",Receive packages and forward them.,regex and category output,True
+K09,1,\bno\s+(?:prior\s+|previous\s+)?experience\s+(?:needed|required|necessary)\b,No previous experience required.,regex and category output,True
+K09,2,\b(?:anyone|everybody|everyone)\s+can\s+apply\b,Everyone can apply.,regex and category output,True
+K09,3,\bno\s+(?:qualifications|skills)\s+(?:required|needed)\b,No qualifications required.,regex and category output,True
+K10,1,\b(?:work|working|earn)\s+from\s+home\b,Work from home.,regex and category output,True
+K10,2,"\b(?:part time|part-time)\b.{0,50}\b(?:extra income|extra cash)\b",Part-time for extra cash.,regex and category output,True
+K10,3,\b(?:home based|home-based)\s+(?:business|opportunity|income)\b,Home-based opportunity.,regex and category output,True

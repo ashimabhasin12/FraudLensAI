@@ -1,74 +1,27 @@
-﻿# FraudLensAI - Preliminary Novelty Assessment
+# FraudLensAI — focused literature positioning
 
-## Research Question
+This is a targeted comparison of directly relevant work, not a systematic review or an exhaustive priority claim. The objective is to isolate the marginal contribution and brittleness of source-linked indicators under repeated template-held-out evaluation. Knowledge grounding, hybrid classification and explainability themselves are not novel claims.
 
-To what extent does integrating explicit fraud knowledge
-with machine learning improve the detection of fraudulent
-job advertisements under leakage-controlled evaluation?
+| Prior work | What it establishes | Distinction / implication for FraudLensAI |
+|---|---|---|
+| Vidros et al. (2017), *Future Internet*, 9(1), 6. [DOI](https://doi.org/10.3390/fi9010006) | Original EMSCAD corpus, duplicate and missing-field issues, handcrafted indicators and text classifiers. | Use the natural class distribution and compare repeated record-random against template-grouped splits; do not claim discovery of duplicates or handcrafted rules. |
+| Naudé, Adebayo & Nanda (2023), *AI & Society*, 38, 1013–1024. [DOI](https://doi.org/10.1007/s00146-022-01469-0) | Examines empirical rules, lexical features, embeddings and transformers for fraud-type classification, including an HR expert-informed labeling protocol. | Binary fraud detection with controlled lexical/structural/knowledge/interaction blocks and per-rule removal tests addresses a different question. Prior results are not directly comparable. |
+| Boumber, Qachfar & Verma (2024), LREC-COLING. [ACL Anthology](https://aclanthology.org/2024.lrec-main.468/) | Cross-domain deception corpus and adapter benchmark; reports correcting flipped job-scam labels and cleaning EMSCAD into a derived subset. | Confirm exact EMSCAD label semantics and release. The derived job-scam subset cannot be treated as an independent new-employment dataset. |
+| Wang, Xu, Siau & Zhang (2026), *Production and Operations Management*. [DOI](https://doi.org/10.1177/10591478261457242) | Combines interpersonal deception theory, prompted text mining and supervised learning; evaluates contextual explanations and user responses. | Source-mapped deterministic patterns, separated feature families and exact linear-score reconstruction are narrower methodological contributions; no human-utility superiority claim. |
+| Jobu, Baral, Rahman & Probor (2026), *Array*, 31, 101191. [DOI](https://doi.org/10.1016/j.array.2026.101191) | Two-stage hybrid SVM/DistilBERT system with structured metadata, ablation, deployment cost and explanation analysis; describes deduplication and external evaluation caveats. | No novelty claim for hybrid SVM, transformer comparisons, explanation or deduplication alone. Focus on explicit source-linked indicators and repeated group-held-out comparisons with conditional paired uncertainty. |
+| B. K. Raghav et al. (2026), ICSFT. [DOI](https://doi.org/10.1109/ICSFT66733.2026.11507788) | BiLSTM job-fraud detection, LIME explanations and rule-based job-type categorization. | Separate fraud-indicator groups and direct additive linear contributions; do not claim explainability itself is new. |
 
-## Existing Research
+The original project bibliography also listed the Veridyx repository (https://github.com/yugvyas/veridyx) and a George Mason University study (https://mars.gmu.edu/handle/1920/13230). Their contents were not accessible in this review; do not assert unverified differences or a priority claim about them.
 
-1. Vidros et al. (2017)
-https://www.mdpi.com/1999-5903/9/1/6
+## Evidence-supported positioning
 
-Established the EMSCAD benchmark and investigated
-handcrafted fraud-detection features.
+- A reproducible audit trail linking 18 rule IDs and 68 researcher-defined patterns to eight official guidance sources, with synthetic behavior checks and explicit scope limitations.
+- Quantifying the change in fraud-class performance when recurring templates are separated, over five repeated evaluations. Random splitting may overstate performance for this corpus and feature design.
+- Isolating lexical, structural, knowledge and interaction features, and measuring individual rule contributions and conditional paired intervals.
+- Examining missing-field robustness, challenging subsets and additive score reconstruction, including negative and inconclusive findings.
 
-2. Naude et al.
-https://doi.org/10.1007/s00146-022-01469-0
+A05 has 63.40% grouped F1; A02 (64.54%) is slightly stronger on clean data. A05's +9.23 pp mean difference versus DistilBERT is not statistically conclusive (conditional interval −5.70 to +15.03 pp). The external 207-record pilot is source-confounded and not independently verified. These limitations belong in the manuscript and should not be hidden.
 
-Investigated handcrafted rules, lexical and semantic
-representations, transformers and fraud-type classification.
+## Source scope
 
-3. Veridyx (2026)
-https://github.com/yugvyas/veridyx
-
-Implements near-duplicate grouping, random versus grouped
-evaluation, portable features, fraud phrase counts,
-DistilBERT and contemporary unlabelled feed evaluation.
-
-4. George Mason University study
-https://mars.gmu.edu/handle/1920/13230
-
-Source currently unavailable. Assessment pending.
-
-## Proposed Research Gap
-
-The independent predictive contribution of source-documented
-explicit fraud rules, separated from lexical, structural
-and interaction features under repeated grouped evaluation,
-requires further investigation.
-
-## Proposed Contributions
-
-- Source-documented and interpretable fraud knowledge.
-- Controlled isolation of explicit knowledge features.
-- Individual rule-level ablation.
-- False-positive analysis by fraud indicator.
-- Repeated grouped evaluation with paired confidence intervals.
-- Sensitivity analysis under alternative grouping methods.
-- Analysis of missing-field and benchmark-specific shortcuts.
-
-## Current Evidence
-
-SVM with Knowledge V2 achieved mean F1 of 63.40%,
-compared with 54.07% for Linear SVM.
-
-Mean improvement: 9.33 percentage points.
-95% confidence interval: -3.26 to +18.90.
-
-The improvement is statistically inconclusive.
-
-Knowledge V2 improved knowledge-only mean F1 by
-18.29 percentage points over Knowledge V1.
-95% confidence interval: +9.00 to +25.51.
-
-This comparison does not yet isolate explicit rules
-from structural and interaction features.
-
-## Limitations
-
-Novelty remains provisional.
-Veridyx results have not been independently reproduced.
-The GMU study remains unavailable.
-Recent data collection requires supervisor approval.
+Reviewed original EMSCAD and Naudé article pages, the DIFrauD paper, publisher/institutional abstracts for 2026 related work, and available metadata on 23 December 2026. Full-paper methodology/priority claims for inaccessible sources remain open. This comparison should be expanded with venue-specific literature before submission.

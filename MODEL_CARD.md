@@ -1,44 +1,26 @@
-﻿# Model Card
+# Model card
 
-## FraudLensAI
+FraudLensAI is a research framework for screening employment advertisements, combining lexical, structural, explicit knowledge and interaction features. The evaluation additionally compares semantic embeddings, simpler classifiers and fine-tuned DistilBERT.
 
-Research framework for detecting fraudulent employment
-advertisements using lexical, semantic and knowledge features.
+## Evaluated configurations
 
-## Evaluated Models
+Twelve initial configurations across five grouped repetitions, followed by five controlled feature ablations, a transformer comparator, individual rule removal, incomplete-field scenarios and post-training explanation fidelity. Group-held-out evaluations use validation-selected thresholds.
 
-- Linear SVM
-- Logistic regression
-- Semantic embeddings
-- Knowledge V1 and V2
-- Lexical-knowledge combinations
-- Lexical-semantic combinations
-- Full hybrid models
+## Selected results (fraud-class F1, five-repetition mean)
 
-Twelve configurations were evaluated across five grouped
-repetitions, resulting in 60 model training runs.
+| Configuration | Mean F1 |
+|---|---:|
+| A01: lexical SVM | 54.07% |
+| A02: lexical + structural | 64.54% |
+| A03: lexical + knowledge | 55.17% |
+| A04: lexical + structural + knowledge | 64.03% |
+| A05: full | 63.40% |
+| DistilBERT | 54.17% |
 
-## Preliminary Performance
+A05's observed +9.23 percentage point contrast against DistilBERT has a conditional paired 95% interval of −5.70 to +15.03 points. Performance varies by split, scenario and threshold. No general superiority is established.
 
-Highest retrospectively observed mean test F1:
-SVM + Knowledge V2, 63.40%.
+## Intended use and limitations
 
-Corresponding Linear SVM baseline: 54.07%.
+Research and experimental risk screening only. Scores are not necessarily probabilities, and legitimate postings can be flagged or scams missed. Explicit patterns can activate for benign contextual cues, and the negation heuristic is limited. A prediction should prompt verification, not a definitive accusation. Exact additive score reconstruction does not establish explanation usefulness to human users.
 
-Mean improvement: 9.33 percentage points.
-95% confidence interval: -3.26 to +18.90 percentage points.
-
-The improvement is statistically inconclusive.
-
-## Intended Use
-
-Research and experimental fraud-risk screening.
-
-## Restrictions
-
-Predictions are not definitive fraud determinations.
-Scores are not necessarily calibrated probabilities.
-Legitimate advertisements may be incorrectly flagged.
-
-Independent recent-data validation, transformer comparison,
-rule-level ablation and missing-field analysis remain pending.
+The external 207-record pilot is exploratory and source-confounded; independent label/text review remains open. The original EMSCAD release/labels also require specific version verification. No deployment accuracy, safety or independent prospective-validation claim is made. Trained model weights are not part of the public release.

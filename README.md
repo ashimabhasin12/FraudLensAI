@@ -1,68 +1,52 @@
-﻿# FraudLensAI
+# FraudLensAI
 
-## Research Question
+Leakage-aware, knowledge-grounded employment-fraud detection. Research prototype — not a definitive fraud verification service.
 
-To what extent does integrating explicit fraud knowledge
-with machine learning improve the detection of fraudulent
-job advertisements under leakage-controlled evaluation?
+## Research question
 
-## Dataset
+To what extent do explicit, source-documented fraud indicators contribute to detection and robustness when lexical, structural and interaction features are separated and recurring templates are kept out of the training/test overlap?
 
-- Original EMSCAD advertisements: 17,880
-- Cleaned advertisements: 17,535
-- Fraudulent advertisements: 855
-- Template groups: 4,685
+## Dataset and evaluation
 
-## Experimental Evaluation
+- Original EMSCAD: 17,880 advertisements; after preprocessing: 17,535, including 855 fraud-labelled advertisements, in 4,685 template groups.
+- Five repeated random and template-grouped splits (seeds 42, 123, 2027, 3407, 5678); model selection and thresholds use validation data.
+- Five feature ablations, a fine-tuned DistilBERT comparator, ten individual V2 rule ablations, challenging-case subsets, and missing-field perturbations.
+- Paired template-group bootstrap intervals (10,000 repetitions; conditional on fitted models).
+- Explicit indicator provenance: eight public consumer-protection sources; V1 has eight rules/40 phrases, V2 ten rules/28 regex patterns. The 68 constructed positive probes and 16 edge-behavior checks demonstrate implementation behavior, not predictive validity.
 
-- 12 model configurations
-- Five grouped train-validation-test repetitions
-- 60 model training runs
-- Zero template-group overlap within each repetition
-- Validation-based model and threshold selection
-- 10,000 paired template-group bootstrap repetitions
+## Selected grouped-test results
 
-## Preliminary Results
+Fraud-class F1, mean across five repetitions.
 
-| Model | Mean F1 |
+| Configuration | Mean F1 |
 |---|---:|
-| Linear SVM | 54.07% |
-| Logistic Regression | 57.90% |
-| Lexical + Knowledge V2 | 61.23% |
-| SVM + Knowledge V2 | 63.40% |
+| Linear SVM (lexical only, A01) | 54.07% |
+| Lexical + structural (A02) | 64.54% |
+| Lexical + explicit knowledge (A03) | 55.17% |
+| Lexical + structural + knowledge (A04) | 64.03% |
+| Complete framework (A05) | 63.40% |
+| DistilBERT | 54.17% |
 
-The SVM with Knowledge V2 achieved an observed mean
-F1 improvement of 9.33 percentage points over Linear SVM.
-The 95% confidence interval was -3.26 to +18.90 percentage
-points, making this improvement statistically inconclusive.
+Lexical SVM F1 was 87.01% under random splitting, versus 54.07% under grouped splitting. The complete framework's observed difference from DistilBERT is +9.23 percentage points (conditional paired 95% interval −5.70 to +15.03 pp); this does not establish superiority. Structural features are the strongest clean-data addition in this ablation. Under severe field removal, feature robustness depends on the scenario. Rule-level effects are mixed.
 
-## Knowledge Representation
+## Exploratory external evaluation
 
-- Knowledge V1: 8 rules and 40 phrase patterns
-- Knowledge V2: 10 rules and 28 regex patterns
-- 10 distinct fraud-indicator categories
+207 candidates: 195 employer postings and 12 consumer-reported suspected scams, comprising 110 template groups (8 scam groups). Automated source audit: 199 reachable pages, 18 exact matches, eight inaccessible pages. All candidates remain pending independent label/text review. Source types are confounded with labels, so this pilot must not be presented as an independently validated or representative employment-fraud benchmark.
 
-## Repository Structure
+## Repository guide
 
-- experiments/: Research experiments
-- knowledge_base/: Fraud rules and provenance
-- src/: Knowledge engines
-- results/: Selected aggregate experimental results
-- backend/: FastAPI research prototype
-- app/: Streamlit interface
-- tests/: Automated system tests
+- `experiments/`: research evaluation, model training, ablation and post-training analysis scripts.
+- `knowledge_base/`, `src/`: rule definitions, provenance mapping and feature engines.
+- `results/`: selected aggregate results (no individual prediction or advertisement records).
+- `docs/provenance/`: source and pattern audit; `tests/provenance/`: deterministic implementation probes.
+- `backend/`, `app/`, `tests/backend/`: existing research prototype and tests.
 
-## Research Status
+See [reproducibility](REPRODUCIBILITY.md), [literature and novelty](docs/NOVELTY_ASSESSMENT.md), [dataset card](DATASET_CARD.md), and [provenance audit](docs/provenance/README.md).
 
-Research in progress. Novelty assessment, transformer
-comparison, rule-level ablation, missing-field analysis
-and independent recent-data validation remain pending.
+## Research status
 
-The application is a research prototype and should not
-be treated as a definitive fraud verification service.
+Internal experiments, archived statistical analyses and source-provenance audit are available. The current release includes selected aggregate tables and scripts, not a fully executable data/model archive. Full reproduction requires authorized source data and regenerated intermediate artifacts. The exact EMSCAD release must be checked for known label-version issues. External candidate verification, final novelty positioning and publication review remain open.
 
 ## Author
 
-Ashima Bhasin
-Department of Computing Science
-Thompson Rivers University, Canada
+Ashima Bhasin — Department of Computing Science, Thompson Rivers University, Canada.
