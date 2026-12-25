@@ -1,0 +1,15 @@
+contrast,version,mean_pp,wins,losses,ties
+Structural,original,10.47300255,5,0,0
+Structural,reproduced,10.01440734,4,1,0
+Knowledge,original,1.09704091,3,2,0
+Knowledge,reproduced,0.11380900,3,2,0
+Knowledge beyond structural,original,-0.51024628,3,2,0
+Knowledge beyond structural,reproduced,-1.21962187,2,3,0
+Structural beyond knowledge,original,8.86571536,4,1,0
+Structural beyond knowledge,reproduced,8.68097647,4,1,0
+Interactions,original,-0.63328836,0,5,0
+Interactions,reproduced,-0.69214115,0,4,1
+Complete vs lexical,original,9.32946791,4,1,0
+Complete vs lexical,reproduced,8.10264432,4,1,0
+Complete vs archived DistilBERT,original,9.22760968,3,2,0
+Complete vs archived DistilBERT,reproduced,8.72995760,3,2,0

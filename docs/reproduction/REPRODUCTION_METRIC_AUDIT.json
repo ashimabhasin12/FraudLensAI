@@ -1,0 +1,9 @@
+{
+  "paired_rows": 25,
+  "duplicates": 0,
+  "partial_export_rows_agree": 15,
+  "reproduced_confusion_count_checks": 25,
+  "reproduced_rounded_ap_checks": 25,
+  "max_difference_from_preliminary_rounded_ap_pp": 0.004944048541821733,
+  "source": "User-exported test metric rows from results/E21_reproduction/20261224_140051/all_metrics.csv; original archived E21 all_metrics.csv. Original and reproduced scores are not identical. No training was performed for this comparison."
+}

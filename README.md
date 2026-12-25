@@ -29,10 +29,6 @@ Fraud-class F1, mean across five repetitions.
 
 Lexical SVM F1 was 87.01% under random splitting, versus 54.07% under grouped splitting. The complete framework's observed difference from DistilBERT is +9.23 percentage points (conditional paired 95% interval −5.70 to +15.03 pp); this does not establish superiority. Structural features are the strongest clean-data addition in this ablation. Under severe field removal, feature robustness depends on the scenario. Rule-level effects are mixed.
 
-## Exploratory external evaluation
-
-207 candidates: 195 employer postings and 12 consumer-reported suspected scams, comprising 110 template groups (8 scam groups). Automated source audit: 199 reachable pages, 18 exact matches, eight inaccessible pages. All candidates remain pending independent label/text review. Source types are confounded with labels, so this pilot must not be presented as an independently validated or representative employment-fraud benchmark.
-
 ## Repository guide
 
 - `experiments/`: research evaluation, model training, ablation and post-training analysis scripts.
@@ -41,12 +37,12 @@ Lexical SVM F1 was 87.01% under random splitting, versus 54.07% under grouped sp
 - `docs/provenance/`: source and pattern audit; `tests/provenance/`: deterministic implementation probes.
 - `backend/`, `app/`, `tests/backend/`: existing research prototype and tests.
 
-See [reproducibility](REPRODUCIBILITY.md), [literature and novelty](docs/NOVELTY_ASSESSMENT.md), [dataset card](DATASET_CARD.md), and [provenance audit](docs/provenance/README.md).
+See [reproducibility](docs/REPRODUCIBILITY.md), [literature and novelty](docs/NOVELTY_ASSESSMENT.md), [dataset card](docs/DATASET_CARD.md), and [provenance audit](docs/provenance/README.md).
 
-## Research status
+## Research evidence and reproducibility
 
-Internal experiments, archived statistical analyses and source-provenance audit are available. The current release includes selected aggregate tables and scripts, not a fully executable data/model archive. Full reproduction requires authorized source data and regenerated intermediate artifacts. The exact EMSCAD release must be checked for known label-version issues. External candidate verification, final novelty positioning and publication review remain open.
+The release provides experiment scripts, selected aggregate metrics, data provenance and source-linked indicator definitions. A separate refit of the five feature configurations across five original seeds preserved their mean F1 ordering (maximum absolute mean difference 0.73 percentage points); exact score parity was not achieved. See the reproducibility documentation for artifact availability, archived predictions, conditional intervals and reproduction diagnostics. Independent external validation remains future work. See [the feature-ablation reproduction comparison](docs/reproduction/REPRODUCTION_COMPARISON.md).
 
-## Author
+## Authors
 
-Ashima Bhasin — Department of Computing Science, Thompson Rivers University, Canada.
+Ashima Bhasin (first author) and Sukhchandan (corresponding author), Department of Computing Science, Thompson Rivers University, Kamloops, British Columbia, Canada.
