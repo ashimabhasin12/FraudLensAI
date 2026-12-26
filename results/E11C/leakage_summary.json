@@ -1,0 +1,10 @@
+{
+    "total_records": 17535,
+    "parsed_records": 17535,
+    "total_groups": 4685,
+    "repeated_template_groups": 1293,
+    "original_cross_split_groups": 983,
+    "records_in_cross_split_groups": 13237,
+    "largest_group": 665,
+    "new_cross_split_groups": 0
+}

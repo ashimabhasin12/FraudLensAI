@@ -1,0 +1,8 @@
+{
+  "total_records": 17535,
+  "total_groups": 4685,
+  "cross_partition_groups": 983,
+  "cross_partition_records": 13237,
+  "cross_partition_record_percentage": 75.48902195608783,
+  "largest_group": 665
+}

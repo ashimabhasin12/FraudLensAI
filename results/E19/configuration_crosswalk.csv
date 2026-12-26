@@ -1,0 +1,6 @@
+configuration,classifier,features,nonlexical_V2_indicators,mean_grouped_f1_percent
+G08,Logistic regression,L+S+K+I,20,61.23
+G11,Linear SVM,L+S+K+I,20,63.40
+G12,Linear SVM,L+semantic+S+K+I,20,57.44
+A03,Linear SVM,L+K,10,55.17
+A05,Linear SVM,L+S+K+I,20,63.40

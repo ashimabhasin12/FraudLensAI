@@ -39,10 +39,14 @@ Lexical SVM F1 was 87.01% under random splitting, versus 54.07% under grouped sp
 
 See [reproducibility](docs/REPRODUCIBILITY.md), [literature and novelty](docs/NOVELTY_ASSESSMENT.md), [dataset card](docs/DATASET_CARD.md), and [provenance audit](docs/provenance/README.md).
 
+## Release evidence
+
+The manuscript-aligned evidence is indexed in [`results/RELEASE_EVIDENCE_INDEX.csv`](results/RELEASE_EVIDENCE_INDEX.csv). It links aggregate results, the grouped split and leakage audits, feature-ablation intervals, company-profile coefficient diagnostics, the seed-2027 DistilBERT training history, and missing-field perturbation audits. Files are linked to the checked supplement by relative path and Git blob SHA. No individual advertisement, prediction or model-weight files are included in this evidence index.
+
 ## Research evidence and reproducibility
 
 The release provides experiment scripts, selected aggregate metrics, data provenance and source-linked indicator definitions. A separate refit of the five feature configurations across five original seeds preserved their mean F1 ordering (maximum absolute mean difference 0.73 percentage points); exact score parity was not achieved. See the reproducibility documentation for artifact availability, archived predictions, conditional intervals and reproduction diagnostics. Independent external validation remains future work. See [the feature-ablation reproduction comparison](docs/reproduction/REPRODUCTION_COMPARISON.md).
 
 ## Authors
 
-Ashima Bhasin (first author) and Sukhchandan (corresponding author), Department of Computing Science, Thompson Rivers University, Kamloops, British Columbia, Canada.
+Ashima Bhasin (first author) and Sukhchandan (co-author), Department of Computing Science, Thompson Rivers University, Kamloops, British Columbia, Canada.

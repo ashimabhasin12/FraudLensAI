@@ -19,8 +19,8 @@ Additional preparation scripts are included as archived workflows; read their pr
 ## Released evidence
 
 - Repeated evaluation seeds: 42, 123, 2027, 3407, 5678.
-- Model and threshold selection use validation data only. Conditional paired bootstrap estimates resample template groups across fixed fitted-model predictions (10,000 draws). Intervals are not adjusted for multiple comparisons; Intervals quantify conditional uncertainty for the reported comparisons.
-- The E27C, E27D and E29 selected aggregates were regenerated from archived predictions and original statistical scripts, without training new models; E19B is already present in the repository. These are aggregate recovery artifacts, not a new full training run.
+- Model and threshold selection use validation data only. Conditional paired bootstrap estimates resample template groups across fixed fitted-model predictions (10,000 draws). Intervals are not adjusted for multiple comparisons; intervals quantify conditional uncertainty for the reported comparisons.
+- The original E19B, E21B, E27C, E27D and E29 statistical scripts were rerun on archived predictions. The 16 comparable CSV results and the E29 protocol JSON matched the supplementary results; these are archived-prediction checks, not fresh model training. The release includes the corresponding aggregate summaries; see the [evidence index](../results/RELEASE_EVIDENCE_INDEX.csv).
 - For deterministic offline pattern checks, run `python tests/provenance/audit_provenance.py`. The checks cover the original engines and do not verify source webpages online or determine fraud labels.
 
 ## Data availability and integrity
